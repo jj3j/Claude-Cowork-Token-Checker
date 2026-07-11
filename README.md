@@ -168,22 +168,6 @@ or:
 $
 ```
 
-## Privacy
-
-Cowork audit files may contain prompts, responses, file paths, tool activity, and other session information.
-
-Do not upload an actual `audit.jsonl` file to GitHub.
-
-A suitable `.gitignore` entry is:
-
-```gitignore
-audit.jsonl
-*.jsonl
-local-agent-mode-sessions/
-```
-
-Before publishing logs or sample output, verify that they do not contain sensitive information.
-
 ## Disclaimer
 
 This project is an independent utility and is not affiliated with, endorsed by, or maintained by Anthropic.
